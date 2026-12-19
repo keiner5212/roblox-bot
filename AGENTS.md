@@ -26,6 +26,7 @@ flags.
 | `docs/setup.md` | install, permissions, troubleshooting |
 | `docs/how-it-works.md` | the loop, the regions, the timing rules |
 | `docs/decisions.md` | every decision and its reason |
+| `docs/portability.md` | what to change to run it on another system |
 | `.k-agent/NOTES.md` | durable notes for the agent |
 
 ## Rules
@@ -42,9 +43,8 @@ flags.
 - Generated paths stay out of git: `bin/`, `.venv/`, `.cache/`, `.tmp/`,
   `__pycache__/`. `uv.lock` stays in.
 - No LICENSE file, the repo stays private.
-- The commit identity comes from `gitm`. `gitm use personal` needs a remote, so
-  run it once the GitHub repo exists. Until then the repo-local identity is
-  already set to the same account.
+- The remote is `https://github.com/keiner5212/roblox-bot.git` and the branch is
+  `main`.
 
 ## Checks
 

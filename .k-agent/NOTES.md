@@ -6,5 +6,4 @@
 - ping OCR: only the rapidocr recognizer runs, on the small value region, every 2 s on its own thread; outliers are dropped by range and median because a wrong ping would move every timing in the loop
 - focus: the game is native Wayland so it never shows up in the X11 focus, so any foreign X11 window holding the focus means the user is elsewhere and the keys are held back
 - memory: only the last frame and the last numbers are kept, the ping history is capped at 120 samples, RSS stays flat at about 185 MB
-- repo: private with no LICENSE file, the loop stays untouched unless asked, and every decision with its reason lives in docs/decisions.md
-- identity: commits use Keiner Alvarado <keiner5212@users.noreply.github.com>; gitm owns the profiles but `gitm use personal` needs a remote, so run it once the GitHub repo exists
+- repo: private with no LICENSE file, remote https://github.com/keiner5212/roblox-bot.git on main, the loop stays untouched unless asked, and every decision with its reason lives in docs/decisions.md

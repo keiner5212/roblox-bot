@@ -26,3 +26,5 @@ Every choice the project makes, and why it was made.
 | Keep the user facing strings in Spanish | they are the ones the player reads in the panel and in the terminal |
 | No LICENSE file, the repo stays private | the project is not published, so no reuse rights are granted |
 | The loop stays untouched while it works | there is no test suite, so the timing rules are verified by playing, not by a check |
+| Keep the system specific pieces in one short list | `docs/portability.md` says what to change on another system, so a port starts with the capture and the keys and leaves the loop alone |
+| Keep the detection, the OCR and the loop plain | they are ordinary Python and OpenCV, so a port to another system does not have to touch the parts that already work |

@@ -39,4 +39,5 @@ exists in the system python.
 - [docs/setup.md](docs/setup.md): full install, permissions, troubleshooting
 - [docs/how-it-works.md](docs/how-it-works.md): the loop, the regions, the timing
 - [docs/decisions.md](docs/decisions.md): every decision and the reason for it
+- [docs/portability.md](docs/portability.md): what to change to run it on another system
 - [AGENTS.md](AGENTS.md): rules for anyone changing this repo
