@@ -1,0 +1,16 @@
+[project]
+name = "rob-auto"
+version = "0.1.0"
+description = "Watcher for the Roblox bunker button: detects its color, reads the ping and presses q and f on a ping based schedule"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "opencv-python>=4.9",
+    "evdev>=1.6",
+    "python-xlib>=0.33",
+    "rapidocr-onnxruntime>=1.3",
+]
+
+[tool.uv]
+package = false
+cache-dir = ".cache/uv"

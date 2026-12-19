@@ -1,0 +1,10 @@
+- venv: `uv venv --python 3.14 --system-site-packages .venv` then `uv sync`; tkinter only exists in the system python
+- capture: KWin ScreenShot2 through bin/rob-capture, a C helper piped from capture_helper.c, about 6 ms per region with the raw pixels in memory; the XDG portal took 250 ms and X11 grabs never see the native Wayland Roblox window
+- authorization: KWin only allows screenshot callers whose desktop entry has X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2, so the helper needs ~/.local/share/applications/rob-auto-capture.desktop plus kbuildsycoca6
+- keys: uinput through evdev with a 20 ms hold, because the game is native Wayland and X11 key injection never reaches it
+- q and f: q builds the bunker so it goes out on every capture; f enters it so it only goes out while the button reads green, after a ping/2 settle, and never twice before the button turns red (up to 2*ping ms)
+- ping OCR: only the rapidocr recognizer runs, on the small value region, every 2 s on its own thread; outliers are dropped by range and median because a wrong ping would move every timing in the loop
+- focus: the game is native Wayland so it never shows up in the X11 focus, so any foreign X11 window holding the focus means the user is elsewhere and the keys are held back
+- memory: only the last frame and the last numbers are kept, the ping history is capped at 120 samples, RSS stays flat at about 185 MB
+- repo: private with no LICENSE file, the loop stays untouched unless asked, and every decision with its reason lives in docs/decisions.md
+- identity: commits use Keiner Alvarado <keiner5212@users.noreply.github.com>; gitm owns the profiles but `gitm use personal` needs a remote, so run it once the GitHub repo exists
